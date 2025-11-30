@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Next Day Predictor - Advanced AI Calendar Analysis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <header>
+            <h1>Next Day Predictor</h1>
+            <p>Advanced AI-Powered Calendar Analysis System</p>
+        </header>
+    <div class="container">
+        
+
+        <div class="predictor-box">
+            <h2>Select Day for Analysis</h2>
+            <select id="daySelect" class="day-selector">
+                <option value="">Choose a day...</option>
+                <option value="Monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday">Friday</option>
+                <option value="Saturday">Saturday</option>
+                <option value="Sunday">Sunday</option>
+            </select>
+            <button id="predictBtn" class="predict-btn" disabled>
+                Start Prediction
+            </button>
+        </div>
+
+        <div id="analysisSection" class="analysis-section hidden">
+            <h3 id="selectedDay">Day Selected: </h3>
+            
+            <div class="loading-container">
+                <div class="loading-spinner"></div>
+                <div id="loadingText" class="loading-text">Initializing quantum calendar matrix...</div>
+            </div>
+
+            <div id="result" class="result hidden">
+                
+                <div class="result-box">
+                    
+                    <h3 id="predictionResult"></h3>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
